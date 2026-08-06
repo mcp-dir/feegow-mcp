@@ -1,5 +1,7 @@
 # Feegow Clinic
 
+[![MCP Queen operational grade](https://mcpqueen.com/badge/io.github.mcp-dir/feegow-mcp.svg)](https://mcpqueen.com/s/io.github.mcp-dir/feegow-mcp)
+
 ### Feegow Clinic para Claude, Cursor e agentes de IA
 
 Gestão completa de clínicas no Feegow Clinic, pacientes, agendamentos, profissionais, especialidades, convênios, financeiro, prontuário eletrônico, propostas e cartão de benefícios. Autenticação por token de acesso (x-access-token) gerado em Configurações → API.
